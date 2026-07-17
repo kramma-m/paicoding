@@ -1,0 +1,139 @@
+[2026-07-17 10:38:54]|||{"logger":"c.g.p.f.web.QuickForumApplication", "thread":"restartedMain", "msg":"Starting QuickForumApplication using Java 23.0.2 on Kramma with PID 42572 (D:\paicoding-main\paicoding-main\paicoding-web\target\classes started by kramma in D:\paicoding-main)"}
+[2026-07-17 10:38:54]|||{"logger":"c.g.p.f.web.QuickForumApplication", "thread":"restartedMain", "msg":"No active profile set, falling back to 1 default profile: "default""}
+[2026-07-17 10:38:54]|||{"logger":"o.s.b.d.restart.ChangeableUrls", "thread":"restartedMain", "msg":"The Class-Path manifest attribute in C:\Users\kramma\.m2\repository\com\github\plexpt\chatgpt\4.4.0\chatgpt-4.4.0.jar referenced one or more files that do not exist: file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/lombok-1.18.30.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/slf4j-api-2.0.7.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/logback-core-1.3.7.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/logback-classic-1.3.7.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/spring-webmvc-5.3.27.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/spring-aop-5.3.27.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/spring-beans-5.3.27.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/spring-context-5.3.27.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/spring-core-5.3.27.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/spring-jcl-5.3.27.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/spring-expression-5.3.27.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/spring-web-5.3.27.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/jackson-databind-2.15.2.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/jackson-annotations-2.15.2.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/jackson-core-2.15.2.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/hutool-all-5.8.26.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/fastjson-2.0.47.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/fastjson2-extension-2.0.47.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/fastjson2-2.0.47.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/okhttp-sse-3.14.9.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/okhttp-3.14.9.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/okio-1.17.2.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/logging-interceptor-3.14.9.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/retrofit-2.9.0.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/converter-jackson-2.9.0.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/adapter-rxjava2-2.9.0.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/rxjava-2.0.0.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/reactive-streams-1.0.3.jar,file:/C:/Users/kramma/.m2/repository/com/github/plexpt/chatgpt/4.4.0/lib/jtokkit-0.4.0.jar"}
+[2026-07-17 10:38:54]|||{"logger":"o.s.b.d.restart.ChangeableUrls", "thread":"restartedMain", "msg":"The Class-Path manifest attribute in C:\Users\kramma\.m2\repository\com\sun\xml\bind\jaxb-impl\2.3.2\jaxb-impl-2.3.2.jar referenced one or more files that do not exist: file:/C:/Users/kramma/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.2/jaxb-runtime-2.3.2.jar,file:/C:/Users/kramma/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.2/txw2-2.3.2.jar,file:/C:/Users/kramma/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.2/istack-commons-runtime-3.0.8.jar,file:/C:/Users/kramma/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.2/stax-ex-1.8.1.jar,file:/C:/Users/kramma/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.2/FastInfoset-1.2.16.jar,file:/C:/Users/kramma/.m2/repository/com/sun/xml/bind/jaxb-impl/2.3.2/jakarta.activation-api-1.2.1.jar"}
+[2026-07-17 10:38:54]|||{"logger":"o.s.b.d.restart.ChangeableUrls", "thread":"restartedMain", "msg":"The Class-Path manifest attribute in C:\Users\kramma\.m2\repository\com\sun\xml\bind\jaxb-core\2.3.0.1\jaxb-core-2.3.0.1.jar referenced one or more files that do not exist: file:/C:/Users/kramma/.m2/repository/com/sun/xml/bind/jaxb-core/2.3.0.1/jaxb-api.jar"}
+[2026-07-17 10:38:54]|||{"logger":"o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor", "thread":"restartedMain", "msg":"Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable"}
+[2026-07-17 10:38:54]|||{"logger":"o.s.b.d.e.DevToolsPropertyDefaultsPostProcessor", "thread":"restartedMain", "msg":"For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'"}
+[2026-07-17 10:38:55]|||{"logger":"o.s.d.r.c.RepositoryConfigurationDelegate", "thread":"restartedMain", "msg":"Multiple Spring Data modules found, entering strict repository configuration mode"}
+[2026-07-17 10:38:55]|||{"logger":"o.s.d.r.c.RepositoryConfigurationDelegate", "thread":"restartedMain", "msg":"Bootstrapping Spring Data Redis repositories in DEFAULT mode."}
+[2026-07-17 10:38:55]|||{"logger":"o.s.d.r.c.RepositoryConfigurationDelegate", "thread":"restartedMain", "msg":"Finished Spring Data repository scanning in 25 ms. Found 0 Redis repository interfaces."}
+[2026-07-17 10:38:55]|||{"logger":"o.m.s.mapper.ClassPathMapperScanner", "thread":"restartedMain", "msg":"No MyBatis mapper was found in '[com.github.paicoding.forum.web]' package. Please check your configuration."}
+[2026-07-17 10:38:57]|||{"logger":"c.g.p.f.c.senstive.SensitiveService", "thread":"restartedMain", "msg":"敏感词初始化完成!"}
+[2026-07-17 10:38:58]|||{"logger":"c.g.p.f.c.a.p.SpringValueRegistry", "thread":"restartedMain", "msg":"配置key格式化输出: ai.maxNum.historyContextCnt -> ai.max-num.history-context-cnt"}
+[2026-07-17 10:38:58]|||{"logger":"c.g.p.f.s.c.s.i.c.ChatGptIntegration", "thread":"restartedMain", "msg":"ChatGpt配置初始化完成: ChatGptIntegration.ChatGptConfig(main=CHAT_GPT_3_5, conf={CHAT_GPT_3_5=ChatGptIntegration.GptConf(keys=[], proxy=true, apiHost=https://api.openai.com/, timeOut=900, maxToken=3000), CHAT_GPT_4=ChatGptIntegration.GptConf(keys=[], proxy=true, apiHost=https://api.openai.com/, timeOut=900, maxToken=200000)})"}
+[2026-07-17 10:38:58]|||{"logger":"c.g.p.f.c.a.p.SpringValueRegistry", "thread":"restartedMain", "msg":"配置key格式化输出: ai.maxNum.historyContextCnt -> ai.max-num.history-context-cnt"}
+[2026-07-17 10:38:58]|||{"logger":"c.g.p.f.c.a.p.SpringValueRegistry", "thread":"restartedMain", "msg":"配置key格式化输出: ai.maxNum.historyContextCnt -> ai.max-num.history-context-cnt"}
+[2026-07-17 10:38:58]|||{"logger":"c.g.p.f.s.c.s.i.d.DoubaoIntegration", "thread":"restartedMain", "msg":"豆包API KEY 未配置，停止初始化DoubaoIntegration"}
+[2026-07-17 10:38:58]|||{"logger":"c.g.p.f.c.a.p.SpringValueRegistry", "thread":"restartedMain", "msg":"配置key格式化输出: ai.maxNum.historyContextCnt -> ai.max-num.history-context-cnt"}
+[2026-07-17 10:38:58]|||{"logger":"c.g.p.f.c.a.p.SpringValueRegistry", "thread":"restartedMain", "msg":"配置key格式化输出: ai.maxNum.historyContextCnt -> ai.max-num.history-context-cnt"}
+[2026-07-17 10:38:58]|||{"logger":"c.g.p.f.c.a.p.SpringValueRegistry", "thread":"restartedMain", "msg":"配置key格式化输出: ai.maxNum.historyContextCnt -> ai.max-num.history-context-cnt"}
+[2026-07-17 10:38:58]|||{"logger":"c.g.p.f.c.a.p.SpringValueRegistry", "thread":"restartedMain", "msg":"配置key格式化输出: ai.maxNum.historyContextCnt -> ai.max-num.history-context-cnt"}
+[2026-07-17 10:38:58]|||{"logger":"c.g.p.f.c.a.p.SpringValueRegistry", "thread":"restartedMain", "msg":"配置key格式化输出: ai.maxNum.historyContextCnt -> ai.max-num.history-context-cnt"}
+[2026-07-17 10:38:59]|||{"logger":"o.s.b.w.e.tomcat.TomcatWebServer", "thread":"restartedMain", "msg":"Tomcat initialized with port(s): 8080 (http)"}
+[2026-07-17 10:38:59]|||{"logger":"o.a.coyote.http11.Http11NioProtocol", "thread":"restartedMain", "msg":"Initializing ProtocolHandler ["http-nio-8080"]"}
+[2026-07-17 10:38:59]|||{"logger":"o.a.catalina.core.StandardService", "thread":"restartedMain", "msg":"Starting service [Tomcat]"}
+[2026-07-17 10:38:59]|||{"logger":"o.a.catalina.core.StandardEngine", "thread":"restartedMain", "msg":"Starting Servlet engine: [Apache Tomcat/9.0.64]"}
+[2026-07-17 10:38:59]|||{"logger":"o.a.c.c.C.[Tomcat].[localhost].[/]", "thread":"restartedMain", "msg":"Initializing Spring embedded WebApplicationContext"}
+[2026-07-17 10:38:59]|||{"logger":"o.s.b.w.s.c.ServletWebServerApplicationContext", "thread":"restartedMain", "msg":"Root WebApplicationContext: initialization completed in 4957 ms"}
+[2026-07-17 10:38:59]|||{"logger":"c.g.p.forum.web.config.PaiWebConfig", "thread":"restartedMain", "msg":"PaiWebConfig init..."}
+[2026-07-17 10:38:59]|||{"logger":"c.g.p.forum.web.config.PaiWebConfig", "thread":"restartedMain", "msg":"WebConfig init 设置jackson序列化long为字符串成功!!!"}
+[2026-07-17 10:39:00]|||{"logger":"c.g.p.f.w.c.i.ForumDataSourceInitializer", "thread":"restartedMain", "msg":"数据库已存在，无需初始化"}
+[2026-07-17 10:39:00]|||{"logger":"com.zaxxer.hikari.HikariDataSource", "thread":"restartedMain", "msg":"HikariPool-1 - Starting..."}
+[2026-07-17 10:39:00]|||{"logger":"com.zaxxer.hikari.HikariDataSource", "thread":"restartedMain", "msg":"HikariPool-1 - Start completed."}
+[2026-07-17 10:39:00]|||{"logger":"o.s.b.d.a.OptionalLiveReloadServer", "thread":"restartedMain", "msg":"LiveReload server is running on port 35729"}
+[2026-07-17 10:39:01]|||{"logger":"liquibase.lockservice", "thread":"restartedMain", "msg":"Successfully acquired change log lock"}
+[2026-07-17 10:39:02]|||{"logger":"liquibase.changelog", "thread":"restartedMain", "msg":"Reading from pai_coding.DATABASECHANGELOG"}
+[2026-07-17 10:39:02]|||{"logger":"liquibase.lockservice", "thread":"restartedMain", "msg":"Successfully released change log lock"}
+[2026-07-17 10:39:02]|||{"logger":"o.a.coyote.http11.Http11NioProtocol", "thread":"restartedMain", "msg":"Starting ProtocolHandler ["http-nio-8080"]"}
+[2026-07-17 10:39:02]|||{"logger":"o.s.b.w.e.tomcat.TomcatWebServer", "thread":"restartedMain", "msg":"Tomcat started on port(s): 8080 (http) with context path ''"}
+[2026-07-17 10:39:02]|||{"logger":"o.s.b.w.e.tomcat.TomcatWebServer", "thread":"restartedMain", "msg":"Tomcat initialized with port(s): 8999 (http)"}
+[2026-07-17 10:39:02]|||{"logger":"o.a.coyote.http11.Http11NioProtocol", "thread":"restartedMain", "msg":"Initializing ProtocolHandler ["http-nio-127.0.0.1-8999"]"}
+[2026-07-17 10:39:02]|||{"logger":"o.a.catalina.core.StandardService", "thread":"restartedMain", "msg":"Starting service [Tomcat]"}
+[2026-07-17 10:39:02]|||{"logger":"o.a.catalina.core.StandardEngine", "thread":"restartedMain", "msg":"Starting Servlet engine: [Apache Tomcat/9.0.64]"}
+[2026-07-17 10:39:02]|||{"logger":"o.a.c.c.C.[Tomcat-1].[localhost].[/]", "thread":"restartedMain", "msg":"Initializing Spring embedded WebApplicationContext"}
+[2026-07-17 10:39:02]|||{"logger":"o.s.b.w.s.c.ServletWebServerApplicationContext", "thread":"restartedMain", "msg":"Root WebApplicationContext: initialization completed in 107 ms"}
+[2026-07-17 10:39:02]|||{"logger":"o.s.b.a.e.web.EndpointLinksResolver", "thread":"restartedMain", "msg":"Exposing 15 endpoint(s) beneath base path '/actuator'"}
+[2026-07-17 10:39:02]|||{"logger":"o.a.coyote.http11.Http11NioProtocol", "thread":"restartedMain", "msg":"Starting ProtocolHandler ["http-nio-127.0.0.1-8999"]"}
+[2026-07-17 10:39:02]|||{"logger":"o.s.b.w.e.tomcat.TomcatWebServer", "thread":"restartedMain", "msg":"Tomcat started on port(s): 8999 (http) with context path ''"}
+[2026-07-17 10:39:03]|||{"logger":"o.s.m.s.b.SimpleBrokerMessageHandler", "thread":"restartedMain", "msg":"Starting..."}
+[2026-07-17 10:39:03]|||{"logger":"o.s.m.s.b.SimpleBrokerMessageHandler", "thread":"restartedMain", "msg":"BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@23134c89]]"}
+[2026-07-17 10:39:03]|||{"logger":"o.s.m.s.b.SimpleBrokerMessageHandler", "thread":"restartedMain", "msg":"Started."}
+[2026-07-17 10:39:03]|||{"logger":"c.g.p.f.web.QuickForumApplication", "thread":"restartedMain", "msg":"Started QuickForumApplication in 9.648 seconds (JVM running for 10.681)"}
+[2026-07-17 10:39:03]|||{"logger":"c.g.p.f.web.QuickForumApplication", "thread":"restartedMain", "msg":"启动成功，点击进入首页: http://127.0.0.1:8080"}
+[2026-07-17 10:39:03]|||{"logger":"c.g.p.f.c.senstive.SensitiveService", "thread":"restartedMain", "msg":"敏感词初始化完成!"}
+[2026-07-17 10:39:03]|||{"logger":"c.g.p.f.s.c.s.i.c.ChatGptIntegration", "thread":"restartedMain", "msg":"ChatGpt 配置已刷新"}
+[2026-07-17 10:39:03]|||{"logger":"c.g.p.f.s.c.s.i.d.DoubaoIntegration", "thread":"restartedMain", "msg":"豆包API KEY 未配置，停止初始化DoubaoIntegration"}
+[2026-07-17 10:39:03]|||{"logger":"c.g.p.f.c.a.DynamicConfigContainer", "thread":"restartedMain", "msg":"配置刷新! 旧:{}, 新:{"view.site.starInfo":"## 该文档仅「二哥的编程星球」VIP 用户可见\n\n二哥的编程星球内容包括：\n\n1. 付费文档：技术派、MYDB 等项目配套的 120+篇教程查看权限\n2. 面试指南：校招、社招的 40 万+字面试求职攻略\n3. 智能助手：无限期使用派聪明 AI 助手，已对接讯飞星火和 ChatGPT双通道，不用花 1 分钱\n4. 专属问答：向二哥 1v1 发起提问，内容不限于 offer 选择、学习路线、职业规划等\n5. 简历修改：提供简历修改服务，附赠星球 100+优质简历模板可供参考\n6. 学习环境：打造一个沉浸式的学习环境，有一种高考冲刺、大学考研的氛围\n\n![](https://cdn.tobebetterjavaer.com/paicoding/153ba04898384c0c6b03dfe6ce1cbe76.jpg)\n\n\n> 步骤①：微信扫描上方二维码，点击「加入知识星球」按钮\n> 步骤②：访问星球置顶帖球友必看：https://t.zsxq.com/11rEo9Pdu 获取项目配套文档的语雀访问地址和密码\n\n\n"}"}
+[2026-07-17 10:39:03]|||{"logger":"c.b.m.c.t.support.ReflectLambdaMeta", "thread":"restartedMain", "msg":"Unable to make field private final java.lang.Class java.lang.invoke.SerializedLambda.capturingClass accessible: module java.base does not "opens java.lang.invoke" to unnamed module @62043840"}
+[2026-07-17 10:39:33]|||{"logger":"c.g.p.f.s.i.s.ImageDimensionBackfillJob", "thread":"paicoding-image-dimension-backfill", "msg":"图片尺寸回填任务开始"}
+[2026-07-17 10:39:53]|||{"logger":"c.g.p.f.s.i.s.ImageDimensionBackfillJob", "thread":"paicoding-image-dimension-backfill", "msg":"图片尺寸回填任务结束: 收录 67 张, 失败 12 张"}
+[2026-07-17 10:40:00]|||{"logger":"c.g.p.f.s.s.s.impl.CountServiceImpl", "thread":"MessageBroker-2", "msg":"开始同步文章阅读计数到数据库"}
+[2026-07-17 10:40:00]|||{"logger":"c.g.p.f.s.s.s.impl.CountServiceImpl", "thread":"MessageBroker-2", "msg":"同步文章阅读计数异常"}
+org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis; nested exception is io.lettuce.core.RedisConnectionException: Unable to connect to localhost/<unresolved>:6379
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.translateException(LettuceConnectionFactory.java:1689)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1597)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getNativeConnection(LettuceConnectionFactory.java:1383)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$SharedConnection.getConnection(LettuceConnectionFactory.java:1366)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getSharedConnection(LettuceConnectionFactory.java:1093)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory.getConnection(LettuceConnectionFactory.java:421)
+	at org.springframework.data.redis.core.RedisConnectionUtils.fetchConnection(RedisConnectionUtils.java:193)
+	at org.springframework.data.redis.core.RedisConnectionUtils.doGetConnection(RedisConnectionUtils.java:144)
+	at org.springframework.data.redis.core.RedisTemplate.executeWithStickyConnection(RedisTemplate.java:370)
+	at org.springframework.data.redis.core.RedisTemplate.scan(RedisTemplate.java:909)
+	at com.github.paicoding.forum.service.statistics.service.impl.CountServiceImpl.scanKeys(CountServiceImpl.java:191)
+	at com.github.paicoding.forum.service.statistics.service.impl.CountServiceImpl.syncArticleReadCountToDb(CountServiceImpl.java:157)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:84)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at org.springframework.scheduling.concurrent.ReschedulingRunnable.run(ReschedulingRunnable.java:95)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:317)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: io.lettuce.core.RedisConnectionException: Unable to connect to localhost/<unresolved>:6379
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:78)
+	at io.lettuce.core.RedisConnectionException.create(RedisConnectionException.java:56)
+	at io.lettuce.core.AbstractRedisClient.getConnection(AbstractRedisClient.java:330)
+	at io.lettuce.core.RedisClient.connect(RedisClient.java:216)
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.lambda$getConnection$1(StandaloneConnectionProvider.java:115)
+	at java.base/java.util.Optional.orElseGet(Optional.java:364)
+	at org.springframework.data.redis.connection.lettuce.StandaloneConnectionProvider.getConnection(StandaloneConnectionProvider.java:115)
+	at org.springframework.data.redis.connection.lettuce.LettuceConnectionFactory$ExceptionTranslatingConnectionProvider.getConnection(LettuceConnectionFactory.java:1595)
+	... 22 common frames omitted
+Caused by: io.netty.channel.AbstractChannel$AnnotatedConnectException: Connection refused: getsockopt: localhost/127.0.0.1:6379
+Caused by: java.net.ConnectException: Connection refused: getsockopt
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method)
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:682)
+	at java.base/sun.nio.ch.SocketChannelImpl.finishConnect(SocketChannelImpl.java:1062)
+	at io.netty.channel.socket.nio.NioSocketChannel.doFinishConnect(NioSocketChannel.java:337)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.finishConnect(AbstractNioChannel.java:334)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:710)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:658)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:584)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:496)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+[2026-07-17 10:40:00]|||{"logger":"c.g.p.forum.core.util.EmailUtil", "thread":"MessageBroker-2", "msg":"sendEmail error com.github.paicoding.forum.service.statistics.service.impl.CountServiceImpl@xhhuiblog@163.com"}
+java.lang.IllegalStateException: Spring ApplicationContext is not active or has been closed.
+	at com.github.paicoding.forum.core.util.SpringUtil.getBean(SpringUtil.java:73)
+	at com.github.paicoding.forum.core.util.EmailUtil.sendMail(EmailUtil.java:38)
+	at com.github.paicoding.forum.core.util.AlarmUtil.append(AlarmUtil.java:18)
+	at com.github.paicoding.forum.core.util.AlarmUtil.append(AlarmUtil.java:11)
+	at ch.qos.logback.core.AppenderBase.doAppend(AppenderBase.java:82)
+	at ch.qos.logback.core.spi.AppenderAttachableImpl.appendLoopOnAppenders(AppenderAttachableImpl.java:51)
+	at ch.qos.logback.classic.Logger.appendLoopOnAppenders(Logger.java:270)
+	at ch.qos.logback.classic.Logger.callAppenders(Logger.java:257)
+	at ch.qos.logback.classic.Logger.buildLoggingEventAndAppend(Logger.java:421)
+	at ch.qos.logback.classic.Logger.filterAndLog_0_Or3Plus(Logger.java:383)
+	at ch.qos.logback.classic.Logger.error(Logger.java:538)
+	at com.github.paicoding.forum.service.statistics.service.impl.CountServiceImpl.syncArticleReadCountToDb(CountServiceImpl.java:179)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.scheduling.support.ScheduledMethodRunnable.run(ScheduledMethodRunnable.java:84)
+	at org.springframework.scheduling.support.DelegatingErrorHandlingRunnable.run(DelegatingErrorHandlingRunnable.java:54)
+	at org.springframework.scheduling.concurrent.ReschedulingRunnable.run(ReschedulingRunnable.java:95)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572)
+	at java.base/java.util.concurrent.FutureTask.run$$$capture(FutureTask.java:317)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java)
+	at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:304)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+[2026-07-17 10:40:00]|||{"logger":"o.s.w.s.c.WebSocketMessageBrokerStats", "thread":"MessageBroker-1", "msg":"WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 6, active threads = 1, queued tasks = 4, completed tasks = 1]"}
